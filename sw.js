@@ -4,7 +4,7 @@
    FILES : pages, feuilles, scripts, polices, icônes, manifeste et la variante 800 px des photos ;
    les autres tailles sont mises en cache à la volée quand la page les affiche en ligne. */
 'use strict';
-const VERSION = 'a67f1743be01';
+const VERSION = 'd60d6e1b91a6';
 const FILES = ["./","assets/contours.svg","assets/fonts/Kalam-Bold.woff2","assets/fonts/Kalam-Regular.woff2","assets/fonts/LICENSE-OpenSans.txt","assets/fonts/OFL-Kalam.txt","assets/fonts/OpenSans-Bold.woff2","assets/fonts/OpenSans-BoldItalic.woff2","assets/fonts/OpenSans-Italic.woff2","assets/fonts/OpenSans-Regular.woff2","assets/icon-180.png","assets/icon-192.png","assets/icon-512.png","assets/style.css","assets/theme.css","assets/topo.js","images/mur-echauffement-main-800.jpg","images/pilier-vigie-main-800.jpg","index.html","manifest.webmanifest","secteurs/mur-echauffement.html","secteurs/pilier-vigie.html","voies.html"];
 const BASE = new URL('./', self.location).href;
 // préfixe propre à ce dossier : plusieurs topos peuvent partager une origine (GitHub Pages)
